@@ -1,0 +1,7 @@
+Seguir estos enlaces para ver aplicaciones de Arduino con WIFI:
+1. https://aprendiendoarduino.wordpress.com/2019/06/30/saber-mas-gestion-de-proyectos-con-arduino/
+1. https://github.com/gmag11/WifiLocation
+
+Aplicación práctica:
+* 1. https://programarfacil.com/blog/arduino-blog/geolocalizacion-wifi-arduino-nodemcu/
+* 1. https://programarfacil.com/blog/arduino-blog/geolocalizacion-wifi-arduino-nodemcu/#Instalar_libreria_WiFiLocation_para_la_geolocalizacion_WiFi
