@@ -8,6 +8,8 @@ Freecad.
 
 Arduinojson.
 
+No usar el pin 13 de Arduino porque al resetear da señales transitorias de activación que no se producen en otros pines (12...).
+
 
 
 
