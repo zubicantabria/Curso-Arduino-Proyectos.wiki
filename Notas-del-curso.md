@@ -6,6 +6,8 @@ Diseño 3d:
 Autodesk (versión Fussion) versión para educación licencia de 3 años.
 Freecad.
 
-Arduinojson
+Arduinojson.
+
+
 
 
