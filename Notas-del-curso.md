@@ -1,2 +1,4 @@
 Voy a utilizar la Wiki del repositorio para tomar notas del curso.
 
+Web interesante sobre diseño y control con Arduino: [Smartians are cloud-connected motors that breathe new life into the things around you.](https://www.frolicstudio.com/portfolio/smartians)
+
